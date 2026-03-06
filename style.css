@@ -1,0 +1,74 @@
+/* Base styles and custom utilities */
+@layer base {
+    html {
+        font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+    }
+}
+
+/* Custom background gradient */
+body {
+    background-image: linear-gradient(to bottom right, #e0f2fe, #e2e8f0); /* Calm blue-gray to light gray */
+    background-attachment: fixed;
+}
+
+/* Frosted glass effect for cards */
+.frosted-glass {
+    background-color: rgba(255, 255, 255, 0.5); /* Semi-transparent white */
+    backdrop-filter: blur(10px); /* Frosted glass effect */
+    -webkit-backdrop-filter: blur(10px); /* For Safari */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Subtle border */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 10px 15px rgba(0, 0, 0, 0.03); /* Soft shadow */
+}
+
+/* Fade-in animation for screen transitions */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-element {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+/* Subtle hover effect for buttons/cards */
+.hover-grow {
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+.hover-grow:hover {
+    transform: translateY(-2px) scale(1.01);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08), 0 12px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Custom progress bar styles */
+.progress-bar-container {
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 9999px;
+    overflow: hidden;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #60a5fa; /* Blue-400 */
+    border-radius: 9999px;
+    transition: width 0.3s ease-out;
+}
+
+/* Ensures content is centered within the main container */
+#app > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+    width: 100%;
+}

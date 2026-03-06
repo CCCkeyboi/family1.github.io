@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>你是否已经逃出原生家庭的阴影？</title>
+    <!-- Tailwind CSS CDN for utility classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins for English, with system font fallbacks for Chinese -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased text-gray-800 bg-gradient-to-br from-blue-100 to-gray-200 min-h-screen flex items-center justify-center p-4 selection:bg-blue-200 selection:text-blue-800">
+    <main id="app" class="relative w-full max-w-lg mx-auto min-h-[400px] sm:min-h-[500px] flex items-center justify-center perspective">
+        <!-- All screens will be dynamically loaded here by JavaScript -->
+    </main>
+
+    <!-- Main application logic -->
+    <script type="module" src="main.js"></script>
+    <script>
+        // Initialize Lucide icons globally after DOM content is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
